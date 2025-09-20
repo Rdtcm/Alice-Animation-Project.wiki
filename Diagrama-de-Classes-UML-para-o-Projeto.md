@@ -15,7 +15,7 @@ class Lara {
   + void falar()
   + void inventar()
 }
-```
+
 
 class Boris {
   - int nivelBateria
@@ -63,4 +63,4 @@ Boris --> Rio : interage
 Boris --> SistemaFiltragem : usa
 Ambiente --> Rio : contém
 Ambiente --> SistemaFiltragem : contém
-@enduml
+@enduml```
