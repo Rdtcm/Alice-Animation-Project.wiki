@@ -1,5 +1,5 @@
 # Roteiro para "A Missão do Rio Limpo"
-## Cena 1: Introdução (30 segundos)
+## Cena 1: Introdução (Estimo 30 segundos)
 
 Cenário: Parque com rio poluído, árvores tristes, lixo flutuando
 Personagens: Lara (humana), Bóris (robô)
@@ -32,7 +32,7 @@ Ação:
 
     -Bóris: "Calculando eficiência: 92% com materiais recicláveis."
 
-## Cena 3: Mobilização (60 segundos)
+## Cena 3: Mobilização (Estimo 60 segundos)
 
 Cenário: Praça da cidade com diversos moradores
 Ação:
@@ -50,7 +50,7 @@ Ação:
 
     -Lara: "Juntos podemos fazer a diferença!"
 
-## Cena 4: Ação Coletiva (60 segundos)
+## Cena 4: Ação Coletiva (Estimo 60 segundos)
 
 Cenário: Margens do rio com a comunidade trabalhando
 Ação:
@@ -68,7 +68,7 @@ Ação:
 
     -Criança: "Estou encontrando muitos plásticos! Vamos reciclar!"
 
-## Cena 5: Transformação (45 segundos)
+## Cena 5: Transformação (Estimo 45 segundos)
 
 Cenário: Rio em processo de limpeza
 Ação:
@@ -86,7 +86,7 @@ Ação:
 
     -Bóris: "Níveis de poluição reduzidos em 85% e melhorando."
 
-## Cena 6: Celebração (30 segundos)
+## Cena 6: Celebração (Estimo 30 segundos)
 
 Cenário: Rio limpo com comunidade reunida
 Ação:
