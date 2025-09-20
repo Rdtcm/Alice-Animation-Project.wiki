@@ -1,106 +1,65 @@
 ```mermaid
-Roteiro para "A Missão do Rio Limpo"
-Cena 1: Introdução (30 segundos)
+@startuml
+abstract class Personagem {
+  - String nome
+  - double posicaoX
+  - double posicaO
+  - double posicaoZ
+  + abstract void mover()
+  + abstract void falar()
+}
 
-Cenário: Parque com rio poluído, árvores tristes, lixo flutuando
-Personagens: Lara (humana), Bóris (robô)
-Ação:
+class Lara {
+  - List<String> inventario
+  + void mover()
+  + void falar()
+  + void inventar()
+}
 
-    Lara entra em cena, olha para o rio com preocupação
+class Boris {
+  - int nivelBateria
+  - String dadosColetados
+  + void mover()
+  + void falar()
+  + void coletarDados()
+  + void filtrarAgua()
+}
 
-    Bóris se aproxima, emite luz vermelha de alerta
+class Morador {
+  - int idade
+  - String ocupacao
+  + void mover()
+  + void falar()
+  + void ajudar()
+}
 
-    Peixes aparecem nadando com dificuldade
-    Diálogo:
+class Rio {
+  - int nivelPoluicao
+  - boolean aguaLimpa
+  + int getNivelPoluicao()
+  + void setNivelPoluicao(int nivel)
+  + void atualizarEstado()
+}
 
-    Lara: "Bóris, olhe o rio! Está tão poluído..."
+class SistemaFiltragem {
+  - double eficiencia
+  + void ativar()
+  + void filtrar()
+}
 
-    Bóris: "Análise completa: níveis de toxinas perigosos. Vida aquática em risco."
+class Ambiente {
+  - List<Objeto> objetos
+  + void adicionarObjeto()
+  + void removerObjeto()
+}
 
-Cena 2: Planejamento (45 segundos)
+Personagem <|-- Lara
+Personagem <|-- Boris
+Personagem <|-- Morador
 
-Cenário: Oficina de Lara com mesas, computadores e ferramentas
-Ação:
-
-    Lara examina amostras de água no microscópio
-
-    Bóris projeta holograma com dados de poluição
-
-    Lara desenha esquemas de filtros
-    Diálogo:
-
-    Lara: "Precisamos de um sistema de filtragem e da ajuda da comunidade!"
-
-    Bóris: "Calculando eficiência: 92% com materiais recicláveis."
-
-Cena 3: Mobilização (60 segundos)
-
-Cenário: Praça da cidade com diversos moradores
-Ação:
-
-    Lara e Bóris apresentam o plano aos moradores
-
-    Moradores mostram entusiasmo e concordam em ajudar
-
-    Crianças, adultos e idosos pegam ferramentas
-    Diálogo:
-
-    Morador 1: "Eu tenho baldes e luvas para compartilhar!"
-
-    Morador 2: "Minha família pode plantar árvores na margem!"
-
-    Lara: "Juntos podemos fazer a diferença!"
-
-Cena 4: Ação Coletiva (60 segundos)
-
-Cenário: Margens do rio com a comunidade trabalhando
-Ação:
-
-    Grupo A coleta lixo manualmente
-
-    Grupo B instala o sistema de filtragem com ajuda de Bóris
-
-    Grupo C planta mudas de árvores
-
-    Mostrar trabalho em equipe e cooperação
-    Diálogo:
-
-    Bóris: "Filtro principal instalado. Iniciando processo de limpeza."
-
-    Criança: "Estou encontrando muitos plásticos! Vamos reciclar!"
-
-Cena 5: Transformação (45 segundos)
-
-Cenário: Rio em processo de limpeza
-Ação:
-
-    Água começa a clarear gradualmente
-
-    Peixes retornam nadando alegremente
-
-    Plantas nas margens florescem
-
-    Sistema de filtragem funcionando com luzes verdes
-    Diálogo:
-
-    Lara: "Está funcionando! A água está ficando limpa!"
-
-    Bóris: "Níveis de poluição reduzidos em 85% e melhorando."
-
-Cena 6: Celebração (30 segundos)
-
-Cenário: Rio limpo com comunidade reunida
-Ação:
-
-    Todos comemoram com sorrisos e aplausos
-
-    Crianças brincam na margem segura
-
-    Animais retornam ao habitat
-
-    Mostrar painel solar alimentando o sistema de filtragem
-    Diálogo:
-
-    Morador idoso: "Há anos não via o rio tão limpo!"
-
-    Lara: "Isto mostra que quando trabalhamos juntos, podemos resolver qualquer problema!"
+Lara --> Rio : interage
+Boris --> Rio : interage
+Boris --> SistemaFiltragem : usa
+Ambiente --> Rio : contém
+Ambiente --> SistemaFiltragem : contém
+@enduml
