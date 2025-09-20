@@ -2,7 +2,7 @@
 ## Cena 1: Introdução (Estimo 30 segundos)
 
 Cenário: Parque com rio poluído, árvores tristes, lixo flutuando
-Personagens: Lara (humana), Bóris (robô)
+Personagens: Lara (pessoa), Bóris (robô)
 Ação:
 
     -Lara entra em cena, olha para o rio com preocupação
