@@ -104,5 +104,3 @@ Ação:
     Morador idoso: "Há anos não via o rio tão limpo!"
 
     Lara: "Isto mostra que quando trabalhamos juntos, podemos resolver qualquer problema!"
-
-```
