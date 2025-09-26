@@ -1,6 +1,6 @@
 
 
-#IMAGEM 1 - CENAS 1-3: O PROBLEMA E O PLANO
+##IMAGEM 1 - CENAS 1-3: O PROBLEMA E O PLANO
 ![Imagem do WhatsApp de 2025-09-26 à(s) 00 39 28_86bc456a](https://github.com/user-attachments/assets/04e0728a-62ce-4fa7-a73c-a0db17cd8421)
 
 
