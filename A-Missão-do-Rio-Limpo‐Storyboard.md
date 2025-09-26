@@ -1,6 +1,6 @@
 
 
-##IMAGEM 1 - CENAS 1-3: O PROBLEMA E O PLANO
+## IMAGEM 1 - CENAS 1-3: O PROBLEMA E O PLANO
 ![Imagem do WhatsApp de 2025-09-26 à(s) 00 39 28_86bc456a](https://github.com/user-attachments/assets/04e0728a-62ce-4fa7-a73c-a0db17cd8421)
 
 
@@ -9,7 +9,7 @@ A história começa no parque da cidade, onde Lara e seu amigo robô Bóris faze
 Determinados a agir, eles se dirigem à oficina de Lara, onde examinam amostras de água e desenvolvem um plano. Bóris projeta hologramas com dados detalhados da poluição enquanto Lara esboça soluções. "Precisamos de um sistema de filtragem e da ajuda da comunidade!" propõe Lara, com Bóris calculando: "Eficiência estimada: 92% usando materiais recicláveis."
 
 Na praça central, Lara e Bóris mobilizam os moradores, que se mostram entusiasmados em ajudar. Crianças, adultos e idosos se unem à causa, oferecendo recursos e habilidades. "Eu tenho baldes e luvas!" oferece um morador, enquanto outro acrescenta: "Minha família pode plantar árvores!" Lara conclui: "Juntos podemos fazer a diferença!"
-#IMAGEM 2 - CENAS 4-6: AÇÃO E TRANSFORMAÇÃO
+## IMAGEM 2 - CENAS 4-6: AÇÃO E TRANSFORMAÇÃO
 ![Imagem do WhatsApp de 2025-09-26 à(s) 00 39 41_1420718c](https://github.com/user-attachments/assets/133faa98-2c10-4f27-bb37-cf83b5bd211e)
 
 
